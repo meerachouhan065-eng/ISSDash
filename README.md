@@ -2,7 +2,7 @@
 
 ### Open-source mission control dashboard for NORAD 25544
 
-![ISSDash mission-control preview](docs/hero.svg)
+![ISSDash mission-control dashboard](docs/screenshots/issdash-dashboard-hero.png)
 
 ISSDash is a dark, data-first web dashboard for exploring the International Space Station in real time. It combines live orbital telemetry, SGP4 propagation, a Cesium 3D globe, a Leaflet 2D ground track, local weather, orbital graphs, mission events, and live video feeds in one responsive mission-control workspace.
 
