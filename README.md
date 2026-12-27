@@ -10,13 +10,20 @@ ISSDash is a dark, data-first web dashboard for exploring the International Spac
 
 The dashboard is designed to stay information-dense while keeping each mode readable:
 
-| Data telemetry | 3D trajectory | Ground track |
-| --- | --- | --- |
-| ![ISSDash data telemetry](docs/screenshots/data-telemetry.png) | ![ISSDash 3D trajectory](docs/screenshots/trajectory-3d.png) | ![ISSDash ground track](docs/screenshots/ground-track.png) |
-
-| Custom mission layout | 2D trajectory map |
-| --- | --- |
-| ![ISSDash custom layout](docs/screenshots/custom-layout.png) | ![ISSDash trajectory map](docs/screenshots/trajectory-map.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Data telemetry</strong><br><img src="docs/screenshots/data-telemetry.png" alt="ISSDash data telemetry" width="100%"></td>
+    <td align="center"><strong>3D trajectory</strong><br><img src="docs/screenshots/trajectory-3d.png" alt="ISSDash 3D trajectory" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Ground track</strong><br><img src="docs/screenshots/ground-track.png" alt="ISSDash ground track" width="100%"></td>
+    <td align="center"><strong>Custom mission layout</strong><br><img src="docs/screenshots/custom-layout.png" alt="ISSDash custom layout" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>2D trajectory map</strong><br><img src="docs/screenshots/trajectory-map.png" alt="ISSDash trajectory map" width="100%"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## What is inside
 
