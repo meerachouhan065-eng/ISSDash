@@ -54,6 +54,10 @@ npm run build
 npm run preview
 ```
 
+## Deploy to Vercel
+
+Import `meerachouhan065-eng/ISSDash` in [Vercel](https://vercel.com/new). The included `vercel.json` already sets the Vite build command and `dist` output directory. Add `VITE_MAP_KEY_HOSTS` with the final Vercel hostname if you enable browser map keys; add the optional `VITE_CARTO_API_KEY` and `VITE_OPENWEATHER_API_KEY` only through Vercel's Environment Variables settings.
+
 The optional `VITE_OPENWEATHER_API_KEY` and `VITE_CARTO_API_KEY` values are only needed for their map overlays. Never commit a real `.env` file or any API key. Set `VITE_MAP_KEY_HOSTS` to a comma-separated allowlist containing `localhost` and your real deployment hostname; keys are disabled automatically on other hosts. This is a client-side safety guard, not a replacement for provider-side domain restrictions and rate limits.
 
 ## Architecture
