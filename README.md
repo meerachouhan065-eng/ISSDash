@@ -21,7 +21,7 @@ The dashboard is designed to stay information-dense while keeping each mode read
   </tr>
   <tr>
     <td align="center"><strong>2D trajectory map</strong><br><img src="docs/screenshots/trajectory-map.png" alt="ISSDash trajectory map" width="100%"></td>
-    <td></td>
+    <td align="center"><strong>Live streams</strong><br><img src="docs/screenshots/streams.png" alt="ISSDash live streams" width="100%"></td>
   </tr>
 </table>
 
