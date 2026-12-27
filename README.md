@@ -35,7 +35,7 @@ npm run build
 npm run preview
 ```
 
-The optional `VITE_OPENWEATHER_API_KEY` value is only needed for the optional OpenWeather overlay. Never commit a real `.env` file or any API key.
+The optional `VITE_OPENWEATHER_API_KEY` and `VITE_CARTO_API_KEY` values are only needed for their map overlays. Never commit a real `.env` file or any API key. Set `VITE_MAP_KEY_HOSTS` to a comma-separated allowlist containing `localhost` and your real deployment hostname; keys are disabled automatically on other hosts. This is a client-side safety guard, not a replacement for provider-side domain restrictions and rate limits.
 
 ## Architecture
 
