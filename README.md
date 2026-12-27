@@ -6,6 +6,18 @@
 
 ISSDash is a dark, data-first web dashboard for exploring the International Space Station in real time. It combines live orbital telemetry, SGP4 propagation, a Cesium 3D globe, a Leaflet 2D ground track, local weather, orbital graphs, mission events, and live video feeds in one responsive mission-control workspace.
 
+## Mission-control gallery
+
+The dashboard is designed to stay information-dense while keeping each mode readable:
+
+| Data telemetry | 3D trajectory | Ground track |
+| --- | --- | --- |
+| ![ISSDash data telemetry](docs/screenshots/data-telemetry.png) | ![ISSDash 3D trajectory](docs/screenshots/trajectory-3d.png) | ![ISSDash ground track](docs/screenshots/ground-track.png) |
+
+| Custom mission layout | 2D trajectory map |
+| --- | --- |
+| ![ISSDash custom layout](docs/screenshots/custom-layout.png) | ![ISSDash trajectory map](docs/screenshots/trajectory-map.png) |
+
 ## What is inside
 
 - **Live telemetry:** altitude, velocity, attitude, orbital elements, state vectors, visibility, and sunrise/sunset events.
